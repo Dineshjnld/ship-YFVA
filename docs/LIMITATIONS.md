@@ -1,0 +1,9 @@
+# Acceptance limits
+
+The real device checks cover one Motorola Android 15 handset and the app versions listed in the physical test report. Sign-in screens, unloaded results, hidden accessibility labels or a changed third-party layout can prevent verification. A broad query may produce a video, channel, ad or Shorts shelf. The executor only confirms layouts with sufficient accessible result evidence. Returning failure does not undo an intent already delivered to the app.
+
+The browser client is implemented and the hosted agent has used its client-tool transport to complete a real Android task. The integration test supplied typed caller input and received hosted audio. The separate native floating session subsequently ran with a live microphone and verified a LinkedIn launch. The real PSTN test remains outstanding. The ElevenLabs workspace had no configured number. Public webhook registration requires an authorized HTTPS gateway and workspace secret.
+
+The single-operator laptop design uses one active lease, one Android device and narrow named actions. ADB authorization persists on the phone independently of an OmniDot lease. The model has no interface for general tapping, text entry into arbitrary applications, messaging, purchases, account changes or launching arbitrary packages. Long-lived personal profiles, always-on agents and a full native accessibility service remain future work.
+
+The offline classifier was tested on eight local invocations across four unique requests. It can misclassify unfamiliar wording. Fixed intent checks and local approval bound its effect. Published benchmarks cover this host and the recorded sample sizes. Operator snapshots use periodic polling. Real telephone latency, credit consumption and fallback peak process memory have not been benchmarked.

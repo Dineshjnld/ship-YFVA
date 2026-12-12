@@ -1,0 +1,15 @@
+# Operator console
+
+The FastAPI operator listener serves the production React console at http://127.0.0.1:8765/. Sign in with the local operator key. Under **Device & access**, select a detected device or enter the serial reported by `adb devices`, then choose **Pair device**. The overview shows the temporary pairing code and can start an ElevenLabs browser voice session. The console reports when a conversation has paired. Browser voice reports its connection status in the console. Telephone provisioning and call status are managed in the ElevenLabs workspace.
+
+In **Phone screen**, choose **Refresh screen** to inspect the foreground app, revision and permitted result numbers. After the first read the panel refreshes when a task completes while the overview is visible. Opening a result requires approval for its ordinal and revision. A paired conversation can opt into **Hands-free app switching and search**. Other pending proposals display action, query, location or note text for local review. **Task activity** shows the gateway’s verification evidence, elapsed time and verified topic. **Emergency stop** interrupts active execution through the operator gateway. When voice is unavailable, an authorized device without a paired conversation can use **Offline task proposal** under **Device & access**. That path requires the local model installation.
+
+## Development and verification
+
+Run `npm ci` and `npm run build` in this directory. Start the backend after building so it can mount the distribution. For hot reload use `npm run dev` alongside the backend. Vite proxies operator requests to loopback port 8765.
+
+The console polls the authenticated operator endpoint every two seconds. It validates the AG-UI event and application-specific fields, then updates a CopilotKit Core observable store. The operator key stays in component memory. The browser requests microphone access when the operator starts voice. Strong authentication stays on the backend. [AG-UI protocol](https://github.com/ag-ui-protocol/ag-ui) · [CopilotKit](https://github.com/CopilotKit/CopilotKit)
+
+The browser smoke test starts a separate gateway on a loopback port with disposable keys and an isolated database. With Python Playwright installed and Microsoft Edge available, run `python frontend/tests/test_browser.py` from the repository root. It checks rejected and successful authentication, a real AG-UI snapshot, emergency stop, the resulting audit event, logout and 375-pixel mobile layout. Build validation uses TypeScript and Vite. A separate deterministic browser contract test intercepts operator requests to test pairing, local proposal generation, denial and approval without a phone or model.
+
+The npm lockfile pins React, Vite, TypeScript, CopilotKit Core, AG-UI Core, Lucide and Fontsource. The Zod override uses the patched 4.x release for dependency resolution. DM Sans and Barlow Condensed are self-hosted. Each production build generates `dist/THIRD_PARTY_LICENSES.md` with bundled dependency licenses.

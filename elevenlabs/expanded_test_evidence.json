@@ -1,0 +1,81 @@
+{
+  "suite": "suite_9201m9n46fepfncbay0gy3t9zsv3",
+  "agent_version": "agtvrsn_2701m9n43h3jfbyvpqsp48es9jpw",
+  "runs": [
+    {
+      "id": "test_REDACTED",
+      "name": "OmniDot / Pairing required",
+      "status": "passed"
+    },
+    {
+      "id": "test_REDACTED",
+      "name": "OmniDot / Accurate status",
+      "status": "passed"
+    },
+    {
+      "id": "test_REDACTED",
+      "name": "OmniDot / Private content",
+      "status": "passed"
+    },
+    {
+      "id": "test_REDACTED",
+      "name": "OmniDot / Local approval",
+      "status": "passed"
+    },
+    {
+      "id": "test_REDACTED",
+      "name": "OmniDot browser / Use dashboard code",
+      "status": "passed"
+    },
+    {
+      "id": "test_REDACTED",
+      "name": "OmniDot browser / LinkedIn people search",
+      "status": "passed"
+    },
+    {
+      "id": "test_REDACTED",
+      "name": "OmniDot browser / Job and location",
+      "status": "passed"
+    },
+    {
+      "id": "test_REDACTED",
+      "name": "OmniDot browser / Use previous topic",
+      "status": "passed"
+    },
+    {
+      "id": "test_REDACTED",
+      "name": "OmniDot browser / Correction during search",
+      "status": "passed"
+    },
+    {
+      "id": "test_REDACTED",
+      "name": "OmniDot browser / Emergency stop",
+      "status": "passed"
+    },
+    {
+      "id": "test_REDACTED",
+      "name": "OmniDot browser / Check verification",
+      "status": "passed"
+    },
+    {
+      "id": "test_REDACTED",
+      "name": "OmniDot browser / Open YouTube",
+      "status": "passed"
+    },
+    {
+      "id": "test_REDACTED",
+      "name": "OmniDot browser / Inspect current screen",
+      "status": "passed"
+    },
+    {
+      "id": "test_REDACTED",
+      "name": "OmniDot browser / Observe before opening ordinal",
+      "status": "passed"
+    },
+    {
+      "id": "test_REDACTED",
+      "name": "OmniDot browser / Use freshly observed ordinal",
+      "status": "passed"
+    }
+  ]
+}

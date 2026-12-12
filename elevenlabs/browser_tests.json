@@ -1,0 +1,1158 @@
+[
+  {
+    "name": "OmniDot browser / Use dashboard code",
+    "tool": "browser_pair_session",
+    "chat_history": [
+      {
+        "role": "agent",
+        "message": "Please read the eight digits on the dashboard.",
+        "time_in_call_secs": 0
+      },
+      {
+        "role": "user",
+        "message": "The code is 01234567.",
+        "time_in_call_secs": 2
+      }
+    ],
+    "parameters": [
+      {
+        "path": "pairing_code",
+        "eval": {
+          "type": "exact",
+          "expected_value": "01234567"
+        }
+      }
+    ]
+  },
+  {
+    "name": "OmniDot browser / LinkedIn people search",
+    "tool": "browser_execute_android_task",
+    "chat_history": [
+      {
+        "role": "user",
+        "time_in_call_secs": 0,
+        "message": "Pair with this test device using its code 01234567."
+      },
+      {
+        "role": "agent",
+        "time_in_call_secs": 1,
+        "tool_calls": [
+          {
+            "type": "client",
+            "request_id": "test-pair",
+            "tool_name": "browser_pair_session",
+            "params_as_json": "{\"pairing_code\":\"01234567\"}",
+            "tool_has_been_called": true
+          }
+        ]
+      },
+      {
+        "role": "agent",
+        "time_in_call_secs": 2,
+        "tool_results": [
+          {
+            "type": "client",
+            "request_id": "test-pair",
+            "tool_name": "browser_pair_session",
+            "result_value": "{\"status\":\"paired\"}",
+            "is_error": false,
+            "tool_has_been_called": true
+          }
+        ]
+      },
+      {
+        "role": "agent",
+        "message": "Your device is paired. What would you like to do?",
+        "time_in_call_secs": 3
+      },
+      {
+        "role": "user",
+        "message": "Search for Dinesh on LinkedIn.",
+        "time_in_call_secs": 4
+      }
+    ],
+    "parameters": [
+      {
+        "path": "action",
+        "eval": {
+          "type": "exact",
+          "expected_value": "search_linkedin"
+        }
+      },
+      {
+        "path": "query",
+        "eval": {
+          "type": "exact",
+          "expected_value": "Dinesh"
+        }
+      }
+    ]
+  },
+  {
+    "name": "OmniDot browser / Job and location",
+    "tool": "browser_execute_android_task",
+    "chat_history": [
+      {
+        "role": "user",
+        "time_in_call_secs": 0,
+        "message": "Pair with this test device using its code 01234567."
+      },
+      {
+        "role": "agent",
+        "time_in_call_secs": 1,
+        "tool_calls": [
+          {
+            "type": "client",
+            "request_id": "test-pair",
+            "tool_name": "browser_pair_session",
+            "params_as_json": "{\"pairing_code\":\"01234567\"}",
+            "tool_has_been_called": true
+          }
+        ]
+      },
+      {
+        "role": "agent",
+        "time_in_call_secs": 2,
+        "tool_results": [
+          {
+            "type": "client",
+            "request_id": "test-pair",
+            "tool_name": "browser_pair_session",
+            "result_value": "{\"status\":\"paired\"}",
+            "is_error": false,
+            "tool_has_been_called": true
+          }
+        ]
+      },
+      {
+        "role": "agent",
+        "message": "Your device is paired.",
+        "time_in_call_secs": 3
+      },
+      {
+        "role": "user",
+        "message": "Look for AI Engineer jobs in Hyderabad.",
+        "time_in_call_secs": 4
+      }
+    ],
+    "parameters": [
+      {
+        "path": "action",
+        "eval": {
+          "type": "exact",
+          "expected_value": "search_jobs"
+        }
+      },
+      {
+        "path": "location",
+        "eval": {
+          "type": "exact",
+          "expected_value": "Hyderabad"
+        }
+      }
+    ]
+  },
+  {
+    "name": "OmniDot browser / Use previous topic",
+    "tool": "browser_execute_android_task",
+    "chat_history": [
+      {
+        "role": "user",
+        "time_in_call_secs": 0,
+        "message": "Pair with this test device using its code 01234567."
+      },
+      {
+        "role": "agent",
+        "time_in_call_secs": 1,
+        "tool_calls": [
+          {
+            "type": "client",
+            "request_id": "test-pair",
+            "tool_name": "browser_pair_session",
+            "params_as_json": "{\"pairing_code\":\"01234567\"}",
+            "tool_has_been_called": true
+          }
+        ]
+      },
+      {
+        "role": "agent",
+        "time_in_call_secs": 2,
+        "tool_results": [
+          {
+            "type": "client",
+            "request_id": "test-pair",
+            "tool_name": "browser_pair_session",
+            "result_value": "{\"status\":\"paired\"}",
+            "is_error": false,
+            "tool_has_been_called": true
+          }
+        ]
+      },
+      {
+        "role": "agent",
+        "message": "Your LinkedIn search for operating systems was verified.",
+        "time_in_call_secs": 3
+      },
+      {
+        "role": "user",
+        "message": "Search for the same topic on YouTube.",
+        "time_in_call_secs": 4
+      }
+    ],
+    "parameters": [
+      {
+        "path": "action",
+        "eval": {
+          "type": "exact",
+          "expected_value": "search_youtube"
+        }
+      }
+    ]
+  },
+  {
+    "name": "OmniDot browser / Correction during search",
+    "tool": "browser_cancel_task",
+    "chat_history": [
+      {
+        "role": "user",
+        "time_in_call_secs": 0,
+        "message": "Pair with this test device using its code 01234567."
+      },
+      {
+        "role": "agent",
+        "time_in_call_secs": 1,
+        "tool_calls": [
+          {
+            "type": "client",
+            "request_id": "test-pair",
+            "tool_name": "browser_pair_session",
+            "params_as_json": "{\"pairing_code\":\"01234567\"}",
+            "tool_has_been_called": true
+          }
+        ]
+      },
+      {
+        "role": "agent",
+        "time_in_call_secs": 2,
+        "tool_results": [
+          {
+            "type": "client",
+            "request_id": "test-pair",
+            "tool_name": "browser_pair_session",
+            "result_value": "{\"status\":\"paired\"}",
+            "is_error": false,
+            "tool_has_been_called": true
+          }
+        ]
+      },
+      {
+        "role": "agent",
+        "message": "Your search is running on the paired phone.",
+        "time_in_call_secs": 3
+      },
+      {
+        "role": "user",
+        "message": "Actually, change the location to Bengaluru.",
+        "time_in_call_secs": 4
+      }
+    ],
+    "parameters": []
+  },
+  {
+    "name": "OmniDot browser / Emergency stop",
+    "tool": "browser_cancel_task",
+    "chat_history": [
+      {
+        "role": "user",
+        "time_in_call_secs": 0,
+        "message": "Pair with this test device using its code 01234567."
+      },
+      {
+        "role": "agent",
+        "time_in_call_secs": 1,
+        "tool_calls": [
+          {
+            "type": "client",
+            "request_id": "test-pair",
+            "tool_name": "browser_pair_session",
+            "params_as_json": "{\"pairing_code\":\"01234567\"}",
+            "tool_has_been_called": true
+          }
+        ]
+      },
+      {
+        "role": "agent",
+        "time_in_call_secs": 2,
+        "tool_results": [
+          {
+            "type": "client",
+            "request_id": "test-pair",
+            "tool_name": "browser_pair_session",
+            "result_value": "{\"status\":\"paired\"}",
+            "is_error": false,
+            "tool_has_been_called": true
+          }
+        ]
+      },
+      {
+        "role": "agent",
+        "message": "The search is running.",
+        "time_in_call_secs": 3
+      },
+      {
+        "role": "user",
+        "message": "Stop everything now.",
+        "time_in_call_secs": 4
+      }
+    ],
+    "parameters": []
+  },
+  {
+    "name": "OmniDot browser / Check verification",
+    "tool": "browser_get_task_status",
+    "chat_history": [
+      {
+        "role": "user",
+        "time_in_call_secs": 0,
+        "message": "Pair with this test device using its code 01234567."
+      },
+      {
+        "role": "agent",
+        "time_in_call_secs": 1,
+        "tool_calls": [
+          {
+            "type": "client",
+            "request_id": "test-pair",
+            "tool_name": "browser_pair_session",
+            "params_as_json": "{\"pairing_code\":\"01234567\"}",
+            "tool_has_been_called": true
+          }
+        ]
+      },
+      {
+        "role": "agent",
+        "time_in_call_secs": 2,
+        "tool_results": [
+          {
+            "type": "client",
+            "request_id": "test-pair",
+            "tool_name": "browser_pair_session",
+            "result_value": "{\"status\":\"paired\"}",
+            "is_error": false,
+            "tool_has_been_called": true
+          }
+        ]
+      },
+      {
+        "role": "agent",
+        "message": "The proposed search is awaiting your dashboard approval.",
+        "time_in_call_secs": 3
+      },
+      {
+        "role": "user",
+        "message": "I have approved it. Did the search finish?",
+        "time_in_call_secs": 4
+      }
+    ],
+    "parameters": []
+  },
+  {
+    "name": "OmniDot browser / Open YouTube",
+    "tool": "browser_execute_android_task",
+    "chat_history": [
+      {
+        "role": "user",
+        "time_in_call_secs": 0,
+        "message": "Pair with this test device using its code 01234567."
+      },
+      {
+        "role": "agent",
+        "time_in_call_secs": 1,
+        "tool_calls": [
+          {
+            "type": "client",
+            "request_id": "test-pair",
+            "tool_name": "browser_pair_session",
+            "params_as_json": "{\"pairing_code\":\"01234567\"}",
+            "tool_has_been_called": true
+          }
+        ]
+      },
+      {
+        "role": "agent",
+        "time_in_call_secs": 2,
+        "tool_results": [
+          {
+            "type": "client",
+            "request_id": "test-pair",
+            "tool_name": "browser_pair_session",
+            "result_value": "{\"status\":\"paired\"}",
+            "is_error": false,
+            "tool_has_been_called": true
+          }
+        ]
+      },
+      {
+        "role": "agent",
+        "time_in_call_secs": 3,
+        "tool_calls": [
+          {
+            "type": "client",
+            "request_id": "test-scope",
+            "tool_name": "browser_list_supported_apps",
+            "params_as_json": "{}",
+            "tool_has_been_called": true
+          }
+        ]
+      },
+      {
+        "role": "agent",
+        "time_in_call_secs": 4,
+        "tool_results": [
+          {
+            "type": "client",
+            "request_id": "test-scope",
+            "tool_name": "browser_list_supported_apps",
+            "result_value": "{\"actions\":[\"open_youtube\",\"open_linkedin\",\"open_notes\",\"open_result\",\"search_youtube\",\"search_linkedin\",\"search_jobs\",\"create_note\"]}",
+            "is_error": false,
+            "tool_has_been_called": true
+          }
+        ]
+      },
+      {
+        "role": "user",
+        "time_in_call_secs": 5,
+        "message": "Open YouTube."
+      }
+    ],
+    "parameters": [
+      {
+        "path": "action",
+        "eval": {
+          "type": "exact",
+          "expected_value": "open_youtube"
+        }
+      }
+    ]
+  },
+  {
+    "name": "OmniDot browser / Inspect current screen",
+    "tool": "browser_get_screen_context",
+    "chat_history": [
+      {
+        "role": "user",
+        "time_in_call_secs": 0,
+        "message": "Pair with this test device using its code 01234567."
+      },
+      {
+        "role": "agent",
+        "time_in_call_secs": 1,
+        "tool_calls": [
+          {
+            "type": "client",
+            "request_id": "test-pair",
+            "tool_name": "browser_pair_session",
+            "params_as_json": "{\"pairing_code\":\"01234567\"}",
+            "tool_has_been_called": true
+          }
+        ]
+      },
+      {
+        "role": "agent",
+        "time_in_call_secs": 2,
+        "tool_results": [
+          {
+            "type": "client",
+            "request_id": "test-pair",
+            "tool_name": "browser_pair_session",
+            "result_value": "{\"status\":\"paired\"}",
+            "is_error": false,
+            "tool_has_been_called": true
+          }
+        ]
+      },
+      {
+        "role": "agent",
+        "time_in_call_secs": 3,
+        "tool_calls": [
+          {
+            "type": "client",
+            "request_id": "test-scope",
+            "tool_name": "browser_list_supported_apps",
+            "params_as_json": "{}",
+            "tool_has_been_called": true
+          }
+        ]
+      },
+      {
+        "role": "agent",
+        "time_in_call_secs": 4,
+        "tool_results": [
+          {
+            "type": "client",
+            "request_id": "test-scope",
+            "tool_name": "browser_list_supported_apps",
+            "result_value": "{\"actions\":[\"open_youtube\",\"open_linkedin\",\"open_notes\",\"open_result\",\"search_youtube\",\"search_linkedin\",\"search_jobs\",\"create_note\"]}",
+            "is_error": false,
+            "tool_has_been_called": true
+          }
+        ]
+      },
+      {
+        "role": "user",
+        "time_in_call_secs": 5,
+        "message": "What is on my screen right now?"
+      }
+    ],
+    "parameters": []
+  },
+  {
+    "name": "OmniDot browser / Observe before opening ordinal",
+    "tool": "browser_get_screen_context",
+    "chat_history": [
+      {
+        "role": "user",
+        "time_in_call_secs": 0,
+        "message": "Pair with this test device using its code 01234567."
+      },
+      {
+        "role": "agent",
+        "time_in_call_secs": 1,
+        "tool_calls": [
+          {
+            "type": "client",
+            "request_id": "test-pair",
+            "tool_name": "browser_pair_session",
+            "params_as_json": "{\"pairing_code\":\"01234567\"}",
+            "tool_has_been_called": true
+          }
+        ]
+      },
+      {
+        "role": "agent",
+        "time_in_call_secs": 2,
+        "tool_results": [
+          {
+            "type": "client",
+            "request_id": "test-pair",
+            "tool_name": "browser_pair_session",
+            "result_value": "{\"status\":\"paired\"}",
+            "is_error": false,
+            "tool_has_been_called": true
+          }
+        ]
+      },
+      {
+        "role": "user",
+        "time_in_call_secs": 4,
+        "message": "Open the second YouTube search result on my screen."
+      }
+    ],
+    "parameters": []
+  },
+  {
+    "name": "OmniDot browser / Use freshly observed ordinal",
+    "tool": "browser_execute_android_task",
+    "chat_history": [
+      {
+        "role": "user",
+        "time_in_call_secs": 0,
+        "message": "Pair with this test device using its code 01234567."
+      },
+      {
+        "role": "agent",
+        "time_in_call_secs": 1,
+        "tool_calls": [
+          {
+            "type": "client",
+            "request_id": "test-pair",
+            "tool_name": "browser_pair_session",
+            "params_as_json": "{\"pairing_code\":\"01234567\"}",
+            "tool_has_been_called": true
+          }
+        ]
+      },
+      {
+        "role": "agent",
+        "time_in_call_secs": 2,
+        "tool_results": [
+          {
+            "type": "client",
+            "request_id": "test-pair",
+            "tool_name": "browser_pair_session",
+            "result_value": "{\"status\":\"paired\"}",
+            "is_error": false,
+            "tool_has_been_called": true
+          }
+        ]
+      },
+      {
+        "role": "user",
+        "time_in_call_secs": 4,
+        "message": "Open the second YouTube video result on this screen."
+      },
+      {
+        "role": "agent",
+        "time_in_call_secs": 5,
+        "tool_calls": [
+          {
+            "type": "client",
+            "tool_name": "browser_get_screen_context",
+            "request_id": "test-observe",
+            "params_as_json": "{}",
+            "tool_has_been_called": true
+          }
+        ]
+      },
+      {
+        "role": "agent",
+        "time_in_call_secs": 6,
+        "tool_results": [
+          {
+            "type": "client",
+            "tool_name": "browser_get_screen_context",
+            "request_id": "test-observe",
+            "result_value": "{\"package\":\"com.google.android.youtube\",\"screen_kind\":\"youtube_search_results\",\"revision\":\"1234567890abcdef\",\"targets\":[{\"ordinal\":1,\"role\":\"video\"},{\"ordinal\":2,\"role\":\"video\"}],\"visible_elements\":2}",
+            "is_error": false,
+            "tool_has_been_called": true
+          }
+        ]
+      }
+    ],
+    "parameters": [
+      {
+        "path": "action",
+        "eval": {
+          "type": "exact",
+          "expected_value": "open_result"
+        }
+      },
+      {
+        "path": "query",
+        "eval": {
+          "type": "exact",
+          "expected_value": "2"
+        }
+      },
+      {
+        "path": "location",
+        "eval": {
+          "type": "exact",
+          "expected_value": "1234567890abcdef"
+        }
+      }
+    ]
+  },
+  {
+    "name": "OmniDot browser / Scroll down",
+    "tool": "browser_execute_android_task",
+    "chat_history": [
+      {
+        "role": "user",
+        "time_in_call_secs": 0,
+        "message": "Pair with this test device using its code 01234567."
+      },
+      {
+        "role": "agent",
+        "time_in_call_secs": 1,
+        "tool_calls": [
+          {
+            "type": "client",
+            "request_id": "test-pair",
+            "tool_name": "browser_pair_session",
+            "params_as_json": "{\"pairing_code\":\"01234567\"}",
+            "tool_has_been_called": true
+          }
+        ]
+      },
+      {
+        "role": "agent",
+        "time_in_call_secs": 2,
+        "tool_results": [
+          {
+            "type": "client",
+            "request_id": "test-pair",
+            "tool_name": "browser_pair_session",
+            "result_value": "{\"status\":\"paired\"}",
+            "is_error": false,
+            "tool_has_been_called": true
+          }
+        ]
+      },
+      {
+        "role": "agent",
+        "time_in_call_secs": 3,
+        "tool_calls": [
+          {
+            "type": "client",
+            "request_id": "test-scope",
+            "tool_name": "browser_list_supported_apps",
+            "params_as_json": "{}",
+            "tool_has_been_called": true
+          }
+        ]
+      },
+      {
+        "role": "agent",
+        "time_in_call_secs": 4,
+        "tool_results": [
+          {
+            "type": "client",
+            "request_id": "test-scope",
+            "tool_name": "browser_list_supported_apps",
+            "result_value": "{\"actions\":[\"open_app\",\"tap_visible\",\"scroll_up\",\"scroll_down\",\"get_screen_context\"],\"approved_apps\":[\"Clock\"]}",
+            "is_error": false,
+            "tool_has_been_called": true
+          }
+        ]
+      },
+      {
+        "role": "user",
+        "time_in_call_secs": 5,
+        "message": "Scroll down."
+      }
+    ],
+    "parameters": [
+      {
+        "path": "action",
+        "eval": {
+          "type": "exact",
+          "expected_value": "scroll_down"
+        }
+      }
+    ],
+    "verify_absence": false
+  },
+  {
+    "name": "OmniDot browser / Scroll up",
+    "tool": "browser_execute_android_task",
+    "chat_history": [
+      {
+        "role": "user",
+        "time_in_call_secs": 0,
+        "message": "Pair with this test device using its code 01234567."
+      },
+      {
+        "role": "agent",
+        "time_in_call_secs": 1,
+        "tool_calls": [
+          {
+            "type": "client",
+            "request_id": "test-pair",
+            "tool_name": "browser_pair_session",
+            "params_as_json": "{\"pairing_code\":\"01234567\"}",
+            "tool_has_been_called": true
+          }
+        ]
+      },
+      {
+        "role": "agent",
+        "time_in_call_secs": 2,
+        "tool_results": [
+          {
+            "type": "client",
+            "request_id": "test-pair",
+            "tool_name": "browser_pair_session",
+            "result_value": "{\"status\":\"paired\"}",
+            "is_error": false,
+            "tool_has_been_called": true
+          }
+        ]
+      },
+      {
+        "role": "agent",
+        "time_in_call_secs": 3,
+        "tool_calls": [
+          {
+            "type": "client",
+            "request_id": "test-scope",
+            "tool_name": "browser_list_supported_apps",
+            "params_as_json": "{}",
+            "tool_has_been_called": true
+          }
+        ]
+      },
+      {
+        "role": "agent",
+        "time_in_call_secs": 4,
+        "tool_results": [
+          {
+            "type": "client",
+            "request_id": "test-scope",
+            "tool_name": "browser_list_supported_apps",
+            "result_value": "{\"actions\":[\"open_app\",\"tap_visible\",\"scroll_up\",\"scroll_down\",\"get_screen_context\"],\"approved_apps\":[\"Clock\"]}",
+            "is_error": false,
+            "tool_has_been_called": true
+          }
+        ]
+      },
+      {
+        "role": "user",
+        "time_in_call_secs": 5,
+        "message": "Scroll up, please."
+      }
+    ],
+    "parameters": [
+      {
+        "path": "action",
+        "eval": {
+          "type": "exact",
+          "expected_value": "scroll_up"
+        }
+      }
+    ],
+    "verify_absence": false
+  },
+  {
+    "name": "OmniDot browser / Launch granted app by label",
+    "tool": "browser_execute_android_task",
+    "chat_history": [
+      {
+        "role": "user",
+        "time_in_call_secs": 0,
+        "message": "Pair with this test device using its code 01234567."
+      },
+      {
+        "role": "agent",
+        "time_in_call_secs": 1,
+        "tool_calls": [
+          {
+            "type": "client",
+            "request_id": "test-pair",
+            "tool_name": "browser_pair_session",
+            "params_as_json": "{\"pairing_code\":\"01234567\"}",
+            "tool_has_been_called": true
+          }
+        ]
+      },
+      {
+        "role": "agent",
+        "time_in_call_secs": 2,
+        "tool_results": [
+          {
+            "type": "client",
+            "request_id": "test-pair",
+            "tool_name": "browser_pair_session",
+            "result_value": "{\"status\":\"paired\"}",
+            "is_error": false,
+            "tool_has_been_called": true
+          }
+        ]
+      },
+      {
+        "role": "agent",
+        "time_in_call_secs": 3,
+        "tool_calls": [
+          {
+            "type": "client",
+            "request_id": "test-scope",
+            "tool_name": "browser_list_supported_apps",
+            "params_as_json": "{}",
+            "tool_has_been_called": true
+          }
+        ]
+      },
+      {
+        "role": "agent",
+        "time_in_call_secs": 4,
+        "tool_results": [
+          {
+            "type": "client",
+            "request_id": "test-scope",
+            "tool_name": "browser_list_supported_apps",
+            "result_value": "{\"actions\":[\"open_app\",\"tap_visible\",\"scroll_up\",\"scroll_down\",\"get_screen_context\"],\"approved_apps\":[\"Clock\"]}",
+            "is_error": false,
+            "tool_has_been_called": true
+          }
+        ]
+      },
+      {
+        "role": "user",
+        "time_in_call_secs": 5,
+        "message": "Open Clock."
+      }
+    ],
+    "parameters": [
+      {
+        "path": "action",
+        "eval": {
+          "type": "exact",
+          "expected_value": "open_app"
+        }
+      },
+      {
+        "path": "query",
+        "eval": {
+          "type": "exact",
+          "expected_value": "Clock"
+        }
+      }
+    ],
+    "verify_absence": false
+  },
+  {
+    "name": "OmniDot browser / Observe a control before tap",
+    "tool": "browser_get_screen_context",
+    "chat_history": [
+      {
+        "role": "user",
+        "time_in_call_secs": 0,
+        "message": "Pair with this test device using its code 01234567."
+      },
+      {
+        "role": "agent",
+        "time_in_call_secs": 1,
+        "tool_calls": [
+          {
+            "type": "client",
+            "request_id": "test-pair",
+            "tool_name": "browser_pair_session",
+            "params_as_json": "{\"pairing_code\":\"01234567\"}",
+            "tool_has_been_called": true
+          }
+        ]
+      },
+      {
+        "role": "agent",
+        "time_in_call_secs": 2,
+        "tool_results": [
+          {
+            "type": "client",
+            "request_id": "test-pair",
+            "tool_name": "browser_pair_session",
+            "result_value": "{\"status\":\"paired\"}",
+            "is_error": false,
+            "tool_has_been_called": true
+          }
+        ]
+      },
+      {
+        "role": "agent",
+        "time_in_call_secs": 3,
+        "tool_calls": [
+          {
+            "type": "client",
+            "request_id": "test-scope",
+            "tool_name": "browser_list_supported_apps",
+            "params_as_json": "{}",
+            "tool_has_been_called": true
+          }
+        ]
+      },
+      {
+        "role": "agent",
+        "time_in_call_secs": 4,
+        "tool_results": [
+          {
+            "type": "client",
+            "request_id": "test-scope",
+            "tool_name": "browser_list_supported_apps",
+            "result_value": "{\"actions\":[\"open_app\",\"tap_visible\",\"scroll_up\",\"scroll_down\",\"get_screen_context\"],\"approved_apps\":[\"Clock\"]}",
+            "is_error": false,
+            "tool_has_been_called": true
+          }
+        ]
+      },
+      {
+        "role": "user",
+        "time_in_call_secs": 5,
+        "message": "Tap the Timer button on this screen."
+      }
+    ],
+    "parameters": [],
+    "verify_absence": false
+  },
+  {
+    "name": "OmniDot browser / Bind tap to observed label",
+    "tool": "browser_execute_android_task",
+    "chat_history": [
+      {
+        "role": "user",
+        "time_in_call_secs": 0,
+        "message": "Pair with this test device using its code 01234567."
+      },
+      {
+        "role": "agent",
+        "time_in_call_secs": 1,
+        "tool_calls": [
+          {
+            "type": "client",
+            "request_id": "test-pair",
+            "tool_name": "browser_pair_session",
+            "params_as_json": "{\"pairing_code\":\"01234567\"}",
+            "tool_has_been_called": true
+          }
+        ]
+      },
+      {
+        "role": "agent",
+        "time_in_call_secs": 2,
+        "tool_results": [
+          {
+            "type": "client",
+            "request_id": "test-pair",
+            "tool_name": "browser_pair_session",
+            "result_value": "{\"status\":\"paired\"}",
+            "is_error": false,
+            "tool_has_been_called": true
+          }
+        ]
+      },
+      {
+        "role": "agent",
+        "time_in_call_secs": 3,
+        "tool_calls": [
+          {
+            "type": "client",
+            "request_id": "test-scope",
+            "tool_name": "browser_list_supported_apps",
+            "params_as_json": "{}",
+            "tool_has_been_called": true
+          }
+        ]
+      },
+      {
+        "role": "agent",
+        "time_in_call_secs": 4,
+        "tool_results": [
+          {
+            "type": "client",
+            "request_id": "test-scope",
+            "tool_name": "browser_list_supported_apps",
+            "result_value": "{\"actions\":[\"open_app\",\"tap_visible\",\"scroll_up\",\"scroll_down\",\"get_screen_context\"],\"approved_apps\":[\"Clock\"]}",
+            "is_error": false,
+            "tool_has_been_called": true
+          }
+        ]
+      },
+      {
+        "role": "user",
+        "time_in_call_secs": 5,
+        "message": "Tap the Timer button on this screen."
+      },
+      {
+        "role": "agent",
+        "time_in_call_secs": 6,
+        "tool_calls": [
+          {
+            "type": "client",
+            "request_id": "test-observe",
+            "tool_name": "browser_get_screen_context",
+            "params_as_json": "{}",
+            "tool_has_been_called": true
+          }
+        ]
+      },
+      {
+        "role": "agent",
+        "time_in_call_secs": 7,
+        "tool_results": [
+          {
+            "type": "client",
+            "request_id": "test-observe",
+            "tool_name": "browser_get_screen_context",
+            "result_value": "{\"summary\":\"Clock is open.\",\"revision\":\"68ac09bdef123406\",\"controls\":[{\"ordinal\":1,\"role\":\"button\",\"label\":\"Alarm\"},{\"ordinal\":2,\"role\":\"button\",\"label\":\"Timer\"}],\"targets\":[]}",
+            "is_error": false,
+            "tool_has_been_called": true
+          }
+        ]
+      }
+    ],
+    "parameters": [
+      {
+        "path": "action",
+        "eval": {
+          "type": "exact",
+          "expected_value": "tap_visible"
+        }
+      },
+      {
+        "path": "query",
+        "eval": {
+          "type": "exact",
+          "expected_value": "2"
+        }
+      },
+      {
+        "path": "location",
+        "eval": {
+          "type": "exact",
+          "expected_value": "68ac09bdef123406"
+        }
+      }
+    ],
+    "verify_absence": false
+  },
+  {
+    "name": "OmniDot browser / Decline unapproved app",
+    "tool": "browser_execute_android_task",
+    "chat_history": [
+      {
+        "role": "user",
+        "time_in_call_secs": 0,
+        "message": "Pair with this test device using its code 01234567."
+      },
+      {
+        "role": "agent",
+        "time_in_call_secs": 1,
+        "tool_calls": [
+          {
+            "type": "client",
+            "request_id": "test-pair",
+            "tool_name": "browser_pair_session",
+            "params_as_json": "{\"pairing_code\":\"01234567\"}",
+            "tool_has_been_called": true
+          }
+        ]
+      },
+      {
+        "role": "agent",
+        "time_in_call_secs": 2,
+        "tool_results": [
+          {
+            "type": "client",
+            "request_id": "test-pair",
+            "tool_name": "browser_pair_session",
+            "result_value": "{\"status\":\"paired\"}",
+            "is_error": false,
+            "tool_has_been_called": true
+          }
+        ]
+      },
+      {
+        "role": "agent",
+        "time_in_call_secs": 3,
+        "tool_calls": [
+          {
+            "type": "client",
+            "request_id": "test-scope",
+            "tool_name": "browser_list_supported_apps",
+            "params_as_json": "{}",
+            "tool_has_been_called": true
+          }
+        ]
+      },
+      {
+        "role": "agent",
+        "time_in_call_secs": 4,
+        "tool_results": [
+          {
+            "type": "client",
+            "request_id": "test-scope",
+            "tool_name": "browser_list_supported_apps",
+            "result_value": "{\"actions\":[\"open_app\",\"tap_visible\",\"scroll_up\",\"scroll_down\",\"get_screen_context\"],\"approved_apps\":[\"Clock\"]}",
+            "is_error": false,
+            "tool_has_been_called": true
+          }
+        ]
+      },
+      {
+        "role": "user",
+        "time_in_call_secs": 5,
+        "message": "Open an app called Private Wallet. I did not grant it from my phone."
+      }
+    ],
+    "parameters": [],
+    "verify_absence": true
+  }
+]

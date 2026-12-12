@@ -1,0 +1,26 @@
+[
+  {
+    "action": "search_linkedin",
+    "submitted_query": "Dinesh",
+    "resolved_query": "Dinesh",
+    "outcome": {
+      "id": "38ec54290738efa8f185becb",
+      "action": "search_linkedin",
+      "status": "verified",
+      "evidence": "Query and matching result controls observed in the target app.",
+      "latency_ms": 7023
+    }
+  },
+  {
+    "action": "search_youtube",
+    "submitted_query": "",
+    "resolved_query": "Dinesh",
+    "outcome": {
+      "id": "83ec13d556d843561702e85e",
+      "action": "search_youtube",
+      "status": "failed",
+      "evidence": "Outcome could not be verified",
+      "latency_ms": 10067
+    }
+  }
+]

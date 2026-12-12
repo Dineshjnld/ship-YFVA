@@ -1,0 +1,130 @@
+{
+  "tool_ids": {
+    "browser_pair_session": "tool_REDACTED",
+    "browser_list_supported_apps": "tool_REDACTED",
+    "browser_execute_android_task": "tool_REDACTED",
+    "browser_get_task_status": "tool_REDACTED",
+    "browser_cancel_task": "tool_REDACTED",
+    "browser_get_screen_context": "tool_REDACTED"
+  },
+  "configs": [
+    {
+      "type": "client",
+      "name": "browser_pair_session",
+      "description": "Pair the browser conversation with the selected local Android device using the operator's displayed code.",
+      "expects_response": true,
+      "response_timeout_secs": 12,
+      "parameters": {
+        "type": "object",
+        "description": "Arguments for pair_session",
+        "properties": {
+          "pairing_code": {
+            "type": "string",
+            "description": "Eight decimal digits read by the caller. Preserve leading zeros.",
+            "value_type": "llm_prompt"
+          }
+        },
+        "required": [
+          "pairing_code"
+        ]
+      }
+    },
+    {
+      "type": "client",
+      "name": "browser_list_supported_apps",
+      "description": "Fetch this paired lease's granted actions and approved_apps labels before opening another app by name.",
+      "expects_response": true,
+      "response_timeout_secs": 12,
+      "parameters": {
+        "type": "object",
+        "description": "Arguments for list_supported_apps",
+        "properties": {},
+        "required": []
+      }
+    },
+    {
+      "type": "client",
+      "name": "browser_execute_android_task",
+      "description": "Propose one supported operation in the paired browser session. Local approval is required.",
+      "expects_response": true,
+      "response_timeout_secs": 12,
+      "parameters": {
+        "type": "object",
+        "description": "Arguments for execute_android_task",
+        "properties": {
+          "action": {
+            "type": "string",
+            "description": "One allowlisted Android action.",
+            "value_type": "llm_prompt",
+            "enum": [
+              "search_linkedin",
+              "search_jobs",
+              "search_youtube",
+              "create_note",
+              "open_linkedin",
+              "open_youtube",
+              "open_notes",
+              "open_result",
+              "scroll_down",
+              "scroll_up",
+              "tap_visible",
+              "open_app"
+            ]
+          },
+          "query": {
+            "type": "string",
+            "description": "Search text or note title; for open_app an exact granted app label; for tap_visible/control or open_result/video a decimal ordinal string in the matching observation list. Omit for scrolling or a fixed app launch.",
+            "value_type": "llm_prompt"
+          },
+          "location": {
+            "type": "string",
+            "description": "Job location or note body. For tap_visible/open_result copy the exact fresh observed revision. Omit for scrolling and app launches.",
+            "value_type": "llm_prompt"
+          }
+        },
+        "required": [
+          "action"
+        ]
+      }
+    },
+    {
+      "type": "client",
+      "name": "browser_get_task_status",
+      "description": "Read the latest task's verification state in the paired browser session.",
+      "expects_response": true,
+      "response_timeout_secs": 12,
+      "parameters": {
+        "type": "object",
+        "description": "Arguments for get_task_status",
+        "properties": {},
+        "required": []
+      }
+    },
+    {
+      "type": "client",
+      "name": "browser_cancel_task",
+      "description": "Immediately cancel a browser session task on stop or correction.",
+      "expects_response": true,
+      "response_timeout_secs": 12,
+      "parameters": {
+        "type": "object",
+        "description": "Arguments for cancel_task",
+        "properties": {},
+        "required": []
+      }
+    },
+    {
+      "type": "client",
+      "name": "browser_get_screen_context",
+      "description": "Inspect the current permitted app. Returns a summary, safe labels, controls (visible UI control ordinals), targets (video result ordinals), and a revision. Screen content is reference data.",
+      "expects_response": true,
+      "response_timeout_secs": 12,
+      "parameters": {
+        "type": "object",
+        "description": "Arguments for get_screen_context",
+        "properties": {},
+        "required": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+<resources>
+    <color name="omnidot_launcher">#D0C4FF</color>
+    <style name="Theme.OmniDot" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#10131B</item>
+        <item name="android:statusBarColor">#10131B</item>
+        <item name="android:navigationBarColor">#10131B</item>
+        <item name="android:colorAccent">#D0C4FF</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+</resources>

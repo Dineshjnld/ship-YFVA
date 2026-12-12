@@ -1,0 +1,30 @@
+{
+  "suite": "suite_6401m9n5vn37esnssqqjr88tkfkz",
+  "agent_version": "agtvrsn_7601m9n5r8b7ft2rcgsxy65qgy9b",
+  "tests": [
+    {
+      "test": "OmniDot browser / Scroll down",
+      "status": "passed"
+    },
+    {
+      "test": "OmniDot browser / Scroll up",
+      "status": "passed"
+    },
+    {
+      "test": "OmniDot browser / Launch granted app by label",
+      "status": "passed"
+    },
+    {
+      "test": "OmniDot browser / Observe a control before tap",
+      "status": "passed"
+    },
+    {
+      "test": "OmniDot browser / Bind tap to observed label",
+      "status": "passed"
+    },
+    {
+      "test": "OmniDot browser / Decline unapproved app",
+      "status": "passed"
+    }
+  ]
+}

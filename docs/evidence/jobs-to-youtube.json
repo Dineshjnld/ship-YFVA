@@ -1,0 +1,14 @@
+[
+  {
+    "action": "search_jobs",
+    "submitted_query": "AI Engineer",
+    "resolved_query": "AI Engineer",
+    "result": {
+      "id": "8e53d86214d736415e5d986b",
+      "action": "search_jobs",
+      "status": "failed",
+      "evidence": "Outcome could not be verified",
+      "latency_ms": 12977
+    }
+  }
+]

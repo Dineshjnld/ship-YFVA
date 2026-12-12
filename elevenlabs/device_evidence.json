@@ -1,0 +1,24 @@
+{
+  "device": "USB-authorized Android test handset",
+  "input": "Typed caller messages over live ElevenLabs WebSocket",
+  "output": "Hosted synthesized speech",
+  "transport": "Shared dashboard client-tool handler forwarded calls to the authenticated local gateway",
+  "conversation_id": "conv_REDACTED",
+  "task_id": "6f07f2505d59a7c5894678ee",
+  "tools_in_order": [
+    "browser_pair_session",
+    "browser_list_supported_apps",
+    "browser_execute_android_task",
+    "browser_get_task_status"
+  ],
+  "action": "search_youtube",
+  "approved_query": "GATE operating systems tutorials",
+  "approval": "Separate operator matched the pending device and query before approval",
+  "status": "verified",
+  "evidence": "Query and matching result controls observed in the target app.",
+  "device_execution_ms": 4697,
+  "hosted_audio_chunks_received": 47,
+  "first_audio_ms_from_websocket_start": 795,
+  "microphone_input_tested": false,
+  "pstn_tested": false
+}

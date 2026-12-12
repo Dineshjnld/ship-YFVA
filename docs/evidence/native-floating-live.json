@@ -1,0 +1,19 @@
+{
+  "hardware": "Moto g45 5G / Android 15",
+  "app_version": "0.4",
+  "observed_at": 1797079911,
+  "transport": "Native foreground voice service to ElevenLabs plus TLS USB gateway",
+  "paired": true,
+  "lease_active": true,
+  "microphone_running": true,
+  "foreground_service": true,
+  "hands_free": true,
+  "verified_tasks": [
+    {
+      "action": "open_linkedin",
+      "status": "verified",
+      "latency_ms": 905,
+      "evidence": "The requested Android application is in the foreground."
+    }
+  ]
+}

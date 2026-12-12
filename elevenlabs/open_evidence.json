@@ -1,0 +1,19 @@
+{
+  "conversation_id": "conv_REDACTED",
+  "task_id": "f1739464ebd9fdd79912aaa6",
+  "device": "USB-authorized Moto g45 5G",
+  "input": "Typed user turns on a live ElevenLabs WebSocket",
+  "output": "41 hosted audio chunks received",
+  "first_audio_ms": 995,
+  "tools": ["browser_pair_session","browser_list_supported_apps","browser_execute_android_task","browser_get_task_status","browser_get_screen_context"],
+  "proposal": {"action":"open_youtube","query":"","location":""},
+  "approval": "The local operator checked the proposal and approved it",
+  "status": "verified",
+  "device_execution_ms": 976,
+  "device_evidence": "The requested Android application is in the foreground.",
+  "screen_observation": "The read succeeded with package com.google.android.youtube and a nonempty observation revision.",
+  "lease_revoked": true,
+  "native_home_restored": true,
+  "microphone_input_tested": false,
+  "pstn_tested": false
+}

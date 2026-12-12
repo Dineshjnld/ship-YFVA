@@ -1,0 +1,9 @@
+{
+  "agent_id": "OMNIDOT_AGENT_ID_PLACEHOLDER",
+  "branch_id": "agtbrch_REDACTED",
+  "name": "OmniDot AI",
+  "language": "en",
+  "llm": "deepseek-v41-flash",
+  "record_voice": false,
+  "retention_days": 0
+}

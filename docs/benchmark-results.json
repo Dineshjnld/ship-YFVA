@@ -1,0 +1,23 @@
+{
+  "operator_snapshot_loopback": {
+    "n": 50,
+    "p50_ms": 14.27,
+    "p95_ms": 20.2,
+    "outcomes": []
+  },
+  "lazy_cpu_classification": {
+    "n": 8,
+    "p50_ms": 3243.03,
+    "p95_ms": 4762.6,
+    "outcomes": [
+      "search_youtube",
+      "create_note",
+      "search_jobs",
+      "clarify",
+      "search_youtube",
+      "create_note",
+      "search_jobs",
+      "clarify"
+    ]
+  }
+}
